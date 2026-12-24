@@ -110,7 +110,7 @@ All scripts in `scripts/` must:
 
 ## Python Application Standards
 
-- Use Python 3.12+
+- Use Python 3.15+
 - Pin dependencies in `requirements.txt`
 - Use `os.getenv()` for configuration
 - Include basic error handling
