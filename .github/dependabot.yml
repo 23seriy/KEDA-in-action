@@ -38,3 +38,31 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: "[deps] "
+
+  # Docker base images
+  - package-ecosystem: "docker"
+    directory: "/apps/producer"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
+
+  - package-ecosystem: "docker"
+    directory: "/apps/worker"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
+
+  - package-ecosystem: "docker"
+    directory: "/apps/rabbit-publisher"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "[deps] "
