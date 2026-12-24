@@ -8,7 +8,7 @@ A hands-on KEDA (Kubernetes Event-Driven Autoscaling) demo running on Minikube. 
 
 - **Kubernetes** 1.35+ via Minikube (profile: `keda-demo`)
 - **KEDA** 2.16 — event-driven autoscaler
-- **Python** 3.12 — producer API, worker, rabbit-publisher
+- **Python** 3.15 — producer API, worker, rabbit-publisher
 - **Redis** — highlight-queue (list-based trigger)
 - **RabbitMQ** — recap-jobs queue (AMQP trigger + TriggerAuthentication)
 - **Helm** — KEDA installation
